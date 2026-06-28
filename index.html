@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Memory Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Personal Memory Assistant</h1>
+        
+        <!-- Add New Memory Section -->
+        <div class="input-box">
+            <h2>Add New Memory</h2>
+            <input type="text" id="noteTitle" placeholder="Title: e.g. Mom's Birthday">
+            <textarea id="noteContent" placeholder="Details: e.g. Dec 15, buy chocolate cake"></textarea>
+            <input type="date" id="noteDate">
+            <button onclick="saveNote()">Save Memory</button>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <h2>Search Memories</h2>
+            <input type="text" id="searchInput" placeholder="Search by title or content..." onkeyup="searchNotes()">
+        </div>
+
+        <!-- Display All Notes -->
+        <h2>Your Memories</h2>
+        <div id="notesList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
